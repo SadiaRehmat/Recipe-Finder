@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
         randomRecipe();
     })
 
-    // get meal
+    // Get meal 
 
     const getMeal = async (text) => {
         try {
@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const showRecipe = (query) => {
 
-        // reset grid
+        // Reset grid
         recipeGrid.innerHTML = "";
 
         if (!query || !query.meals) {
